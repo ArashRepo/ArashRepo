@@ -1,106 +1,65 @@
-<h1 align="center">Hi 👋, I'm Arash Alikhani</h1>
-<h3 align="center">Infrastructure & Backend Systems Engineer | ASP.NET Core | BPM & Industrial Systems</h3>
+<p align="center"><img src="./banner.svg" width="100%" alt="Arash Alikhani, Industrial Software and Infrastructure Engineer" /></p>
 
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=arashrepo&label=Profile%20views&color=0e75b6&style=flat" alt="arashrepo" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/arashalikhani-3072ba1b3"><img src="https://img.shields.io/badge/LinkedIn-connect-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:arashpro77@gmail.com"><img src="https://img.shields.io/badge/Email-say%20hello-ffb000?style=for-the-badge&logo=gmail&logoColor=black" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ArashRepo&label=Profile%20views&color=0f2a33&style=for-the-badge" alt="Profile views" />
 </p>
 
----
+### 👋 Hi, I'm Arash
 
-## 🧠 About Me
+I build reliable, scalable and maintainable **enterprise and industrial software**. I like going beyond application code, into how systems are designed, deployed, integrated, operated and maintained in the real world.
 
-I am a backend and systems engineer focused on designing **scalable business process platforms and industrial software systems**.
+> Great engineering is not just about writing code; it's about building systems that remain reliable as complexity grows.
 
-My work revolves around:
-- Business Process Management (BPMS)
-- Industrial automation systems
-- Scalable backend architectures
-- Data-driven enterprise applications
-
-I specialize in building systems where **workflow, correctness, and scalability matter more than UI complexity**.
-
----
-
-## 🏗️ Current Work
-
-- BPMS Engine development at **MyData**
-- Industrial systems development at **Industrial Factory**
-- Backend system design using ASP.NET Core
-- Workflow-based enterprise applications
+```yaml
+# arash.yaml
+role: Industrial Software & Infrastructure Engineer
+building:
+  - industrial software
+  - ASP.NET Core backends
+  - enterprise apps with complex business workflows
+improving: [architecture, maintainability, reliability]
+interests: [MES, BPM/BPMS, distributed systems, system design, platform engineering]
+```
 
 ---
 
-## ⚙️ Tech Stack
+## 🧰 Toolbox
 
-**Backend**
-- C#
-- ASP.NET Core
-- Django
-- REST APIs
+| Layer | Tools |
+|:--|:--|
+| **Backend** | <img src="https://skillicons.dev/icons?i=cs,dotnet" height="40" alt="C#, .NET" /><br>ASP.NET Core, EF Core, REST APIs, background processing |
+| **Data & messaging** | <img src="https://skillicons.dev/icons?i=postgres,redis,rabbitmq,elasticsearch" height="40" alt="PostgreSQL, Redis, RabbitMQ, Elasticsearch" /><br>Microsoft SQL Server |
+| **Infrastructure** | <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,linux" height="40" alt="Docker, Kubernetes, Azure, Linux" /><br>Azure DevOps, CI/CD, IIS, WSL2 |
+| **Frontend** | <img src="https://skillicons.dev/icons?i=angular,js,ts" height="40" alt="Angular, JavaScript, TypeScript" /><br>Blazor |
 
-**Architecture & Systems**
-- BPM / BPMS systems
-- Event-driven thinking
-- Clean architecture principles
-- Modular backend design
+## 🏗️ Architecture I work with
 
-**Data**
-- SQL Server
-- PostgreSQL
-- Relational data modeling
+`Modular` `Vertical Slice` `DDD` `Event-Driven` `Distributed Systems` `Workflow Engines`
 
-**Frontend (supporting role)**
-- Angular
-- Blazor
-- JavaScript / TypeScript
+**Domains:** industrial automation, MES, BPMS, enterprise workflow platforms, complex business applications, industrial data and process integration.
 
-**Infrastructure**
-- Docker
-- Redis
-- RabbitMQ
-- Elasticsearch
-- Kubernetes (basic to intermediate)
+## 🛤️ Journey
 
----
+```mermaid
+timeline
+    2017 - 2019 : Freelance Web Developer
+    2020 - 2024 : BPMS Developer at MyData
+    2024 - Present : Industrial Software Engineer
+```
 
-## 🧩 Domain Expertise
+## 🎯 Now leveling up
 
-- Industrial automation systems
-- Business process management (BPMS)
-- Workflow orchestration systems
-- Enterprise backend platforms
+- ☸️ Kubernetes and cloud-native infrastructure
+- ⚙️ DevOps and infrastructure automation
+- 🕸️ Distributed systems architecture
+- 📈 Observability, reliability and performance
+- 🚀 Scalable .NET application infrastructure
+- 🤖 AI-assisted software engineering
+
+**Long-term goal:** to design, build and operate complex industrial software platforms, from application architecture to production infrastructure.
 
 ---
 
-## 💼 Experience
-
-**Industrial Systems Developer**  
-Industrial Factory | 2024 – Present  
-
-**BPMS Developer**  
-MyData | 2020 – 2024  
-
-**Freelance Web Developer**  
-2017 – 2019  
-
----
-
-## 🎯 Current Focus
-
-- Scalable SaaS architecture
-- Workflow engine design
-- Event-driven backend systems
-- Improving system design skills (DDD mindset, not dogma)
-
----
-
-## 📫 Contact
-
-- Email: **arashpro77@gmail.com**
-- LinkedIn: https://www.linkedin.com/in/arashalikhani-3072ba1b3
-
----
-
-## ⚡ Fun Fact
-
-Coffee fuels most of my system designs ☕
+<p align="center">⚡ <b>Beyond code:</b> 🏋️ strength training · 🎾 tennis · 🧭 exploring new tech · 🔥 learning outside my comfort zone</p>
